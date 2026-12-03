@@ -1,5 +1,7 @@
 # AevryndWeb
 
+> MVC 網站原始碼在 [Aevrynd 的 `modules/aevrynd-web/`](https://github.com/peca12968/Aevrynd/tree/main/modules/aevrynd-web) 維護。此倉庫保留舊版網站歷史和 `character-history-v249` 素材分支。
+
 Aevrynd 遊戲引擎開發歷程網站的 ASP.NET Core MVC 版本。網站保留 3D 角色檢視、成年內容確認、裸體切換二次確認，以及以 SQL Server 儲存的在線人數與瀏覽人次。
 
 ## 本機執行
